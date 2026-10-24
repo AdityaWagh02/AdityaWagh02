@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E75B6,100:1B2A41&height=200&section=header&text=Aditya%20Wagh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%E2%80%A2%20QA%20Automation%20Engineer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,100:F472B6&height=210&section=header&text=Aditya%20Wagh&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%E2%80%A2%20QA%20Automation%20Engineer&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=720&lines=Building+robust+backends+with+Spring+Boot;Automating+tests+with+Selenium+%26+REST+Assured;Training+at+C-DAC+%7C+B.Tech+CSE+(Cyber+Security)+2026;Open+to+Java+%7C+Backend+%7C+SDET+roles" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+robust+backends+with+Spring+Boot;Automating+tests+with+Selenium+%26+REST+Assured;B.Tech+CSE+(Cyber+Security)+%7C+Pune%2C+India;Open+to+Java+%7C+Backend+%7C+SDET+roles" alt="Typing animation"/>
 
 <br/>
 
+<a href="https://adityawagh02.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/aditya-wagh-853666266"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:aditya.wagh0211@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://leetcode.com/u/omwagh0211/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://adityawagh02.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=AdityaWagh02&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=AdityaWagh02&label=Profile%20Views&color=a78bfa&style=flat"/>
 <img src="https://img.shields.io/github/followers/AdityaWagh02?label=Followers&style=social"/>
 
 </div>
@@ -20,27 +20,32 @@
 
 ## 👨‍💻 About Me
 
-I build backend systems in **Java and Spring Boot** and test them the way a QA engineer would: with automated API and UI suites that run in CI.
+I'm a **B.Tech CSE (Cyber Security)** graduate who builds backends in **Java and Spring Boot** and tests them like a QA engineer, with automated API and UI suites that run in CI. My Cyber Security degree means I tend to think about how things break as well as how they work.
 
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech CSE (Cyber Security), 2026, G.H. Raisoni College of Engineering and Management, Pune, **CGPA 8.4 / 10** |
-| 🏛️ **Training** | C-DAC, enterprise-grade backend and full stack development |
-| 🎯 **Focus** | Java backend, API and UI test automation, full stack development |
-| 🌱 **Learning** | Spring Security, Hibernate & JPA, Docker, CI/CD, Microservices, System Design |
-| 🏆 **Highlights** | 110+ LeetCode problems, SAP Learning Certified, Credly Verified Badge |
+<div align="center">
+
+| 🧩 Projects | 🧠 LeetCode | 🏅 Certifications | 🎓 CGPA |
+|:---:|:---:|:---:|:---:|
+| **8** built | **110+** solved | **3** verified | **8.4 / 10** |
+
+</div>
+
+- 🎯 **Focus:** Java backend, API and UI test automation, full stack development
+- 🏛️ **Training:** C-DAC, enterprise-grade backend and full stack skills
+- 🌱 **Learning:** Spring Security, Hibernate & JPA, Docker, CI/CD, System Design, Cloud Fundamentals, LangChain / Agentic AI
+- 📄 **Published:** a technical research paper via SCRS Publications
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Tech Stack
 
-**Languages & Frameworks**
+**Languages & Backend**
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,spring,python,javascript,html,css"/>
 </p>
 
-**Databases · Tools · DevOps**
+**Databases & Tools**
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,docker,linux,idea,vscode"/>
@@ -66,54 +71,70 @@ I build backend systems in **Java and Spring Boot** and test them the way a QA e
 
 ### 🧪 Testing & Automation
 
-| Project | Highlights | Tech |
+| Project | What it does | Tech |
 |---|---|---|
-| 🔌 **REST Assured API Framework** | API automation with Extent Reports and GitHub Actions CI | `Java` `REST Assured` `TestNG` |
-| 🧪 **OrangeHRM Selenium Framework** | Page Object Model with data-driven testing | `Selenium` `TestNG` |
+| 🔌 [**REST Assured API Automation Framework**](https://github.com/AdityaWagh02/REST-Assured-API-Automation-Framework) | Automates GET, POST, PUT, DELETE, login and registration flows with response validation, JSON schema checks, Extent Reports and GitHub Actions CI/CD | `Java` `REST Assured` `TestNG` `Maven` |
+| 🧪 [**OrangeHRM Selenium Framework**](https://github.com/AdityaWagh02/orangehrm-selenium-automation-framework) | Page Object Model suite covering login, employee and leave management, with data-driven, cross-browser and headless runs | `Java` `Selenium` `TestNG` |
 
-### ☕ Full Stack
+### ☕ Full Stack & Backend
 
-| Project | Highlights | Tech |
+| Project | What it does | Tech |
 |---|---|---|
-| ✅ **Full Stack Todo App** | JWT authentication, CRUD operations, dashboard | `Spring Boot` `React` |
+| ✅ [**Full Stack Todo App**](https://github.com/AdityaWagh02/fullstack-todo-app) | JWT-secured app with CRUD, priorities, filtering and a task statistics dashboard | `Spring Boot` `React` `PostgreSQL` |
+| 🏢 [**Enterprise Expense & Audit System**](https://github.com/AdityaWagh02/Enterprise-expense-and-audit-management-system) | Role-based access, multi-level approval workflows, audit trails and reporting dashboards | `Python` `SQL` |
+| 🏨 [**Hotel Management System**](https://github.com/AdityaWagh02/Hotel-Management-System-JDBC) | Command-line booking system with create, view, update and delete operations | `Java` `JDBC` `MySQL` |
 
-### 🤖 AI / Computer Vision
+### 🤖 AI & Computer Vision
 
-| Project | Highlights | Tech |
+| Project | What it does | Tech |
 |---|---|---|
-| 🎥 **Smart Surveillance System** | Real-time criminal and missing person detection | `Python` `YOLOv8` |
-| 📰 **AI Fake News Detection** | ML-based fake news classifier | `Python` `Scikit-Learn` |
-| 📸 **SmartAttend** | Face recognition plus QR attendance | `Python` `OpenCV` |
-
-> 📂 More on my [portfolio](https://adityawagh02.github.io/Portfolio/) and in my [repositories](https://github.com/AdityaWagh02?tab=repositories).
+| 🎥 [**Smart Surveillance System**](https://github.com/AdityaWagh02/Smart-Surveillance-System-for-Missing-Persons-Criminal-Detection-with-Real-Time-Alerting) | Real-time missing person and criminal detection on live video, with automated alerts and database storage | `Python` `YOLO` `OpenCV` `MySQL` |
+| 📰 [**AI Fake News Detection**](https://github.com/AdityaWagh02/AI-Fake-News-Detection-System) | TF-IDF with Logistic Regression, SVM and ensemble models, reaching 99% accuracy, served through Streamlit | `Python` `Scikit-Learn` `Streamlit` |
+| 📸 [**SmartAttend**](https://github.com/AdityaWagh02/SmartAttend-Face-QR-Attendance-Manager) | Attendance via face recognition plus QR verification, with automated reports and a dashboard | `Python` `OpenCV` `MySQL` |
 
 ---
 
-## 📊 GitHub Stats
+## 🎓 Education
+
+**B.Tech, Computer Science (Cyber Security)**, G.H. Raisoni College of Engineering and Management, Pune · 2022 – 2026 · **CGPA 8.4 / 10**
+
+---
+
+## 📜 Certifications & Achievements
+
+| | |
+|---|---|
+| 🏅 [Deepening ABAP Programming Knowledge](https://badger.learning.sap.com/verify/xikel-nyhif-bypot-butyn-kevip) | SAP, verified |
+| 🏅 [Basic ABAP Programming](https://badger.learning.sap.com/verify/xulyg-selot-gavol-cebut-mitop) | SAP, verified |
+| 🏅 [Web Development Fundamentals](https://www.credly.com/badges/d7b18e4d-8c6d-442d-b813-9f247b2c654b) | IBM, Credly verified |
+| 🏆 110+ LeetCode problems solved | Data Structures & Algorithms |
+| 📄 Technical research publication | SCRS Publications |
+
+---
+
+## 📊 GitHub & Coding Stats
 
 <p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=AdityaWagh02&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaWagh02&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=AdityaWagh02&show_icons=true&theme=radical&hide_border=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaWagh02&layout=compact&theme=radical&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=AdityaWagh02&theme=radical&hide_border=true"/>
 </p>
 
 ---
 
-## 📜 Certifications
+## 🤝 Let's Connect
 
-🏛️ C-DAC (ongoing) &nbsp;•&nbsp; 🏅 SAP Learning &nbsp;•&nbsp; 🏅 Credly Verified Badge &nbsp;•&nbsp; 🛡️ Cyber Security Internship
+**Open to:** `Java Developer` `Backend Developer` `Software Engineer` `SDET / QA Automation` `Full Stack Developer` `Graduate Engineer Trainee`
 
----
-
-## 💼 Open To
-
-`Java Developer` `Backend Developer` `Software Engineer` `SDET` `Full Stack Developer` `Graduate Engineer Trainee`
-
-📩 Available for opportunities after C-DAC. Feel free to reach out at **aditya.wagh0211@gmail.com**.
+📍 Pune, Maharashtra, India &nbsp;•&nbsp; 📩 **aditya.wagh0211@gmail.com** &nbsp;•&nbsp; 🌐 [Portfolio](https://adityawagh02.github.io/Portfolio/)
 
 <div align="center">
 
 ⭐ Thanks for visiting! If you like my work, drop a star on my repos. ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A41,100:0E75B6&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,100:A78BFA&height=100&section=footer" width="100%"/>
 
 </div>
