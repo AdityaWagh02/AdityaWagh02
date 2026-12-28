@@ -20,20 +20,20 @@
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech CSE (Cyber Security)** graduate who builds backends in **Java and Spring Boot** and tests them like a QA engineer, with automated API and UI suites that run in CI. My Cyber Security degree means I tend to think about how things break as well as how they work.
+I'm a **B.Tech CSE (Cyber Security)** graduate, now pursuing the **PG Diploma in Mobile Computing at C-DAC**. I build backends in **Java and Spring Boot** and test them like a QA engineer, with automated API and UI suites. My Cyber Security degree means I tend to think about how things break as well as how they work.
 
 <div align="center">
 
 | 🧩 Projects | 🧠 LeetCode | 🏅 Certifications | 🎓 CGPA |
 |:---:|:---:|:---:|:---:|
-| **8** built | **110+** solved | **3** verified | **8.4 / 10** |
+| **8** built | **120+** solved | **4** verified | **8.4 / 10** |
 
 </div>
 
 - 🎯 **Focus:** Java backend, API and UI test automation, full stack development
-- 🏛️ **Training:** C-DAC, enterprise-grade backend and full stack skills
+- 🏛️ **Training:** PG Diploma in Mobile Computing, C-DAC (Sunbeam Institute, Pune)
 - 🌱 **Learning:** Spring Security, Hibernate & JPA, Docker, CI/CD, System Design, Cloud Fundamentals, LangChain / Agentic AI
-- 📄 **Published:** a technical research paper via SCRS Publications
+- 📄 **Published:** [a research paper on smart surveillance](https://publications.scrs.in/chapter/978-81-975670-6-3/9) via SCRS Publications
 
 ---
 
@@ -42,7 +42,7 @@ I'm a **B.Tech CSE (Cyber Security)** graduate who builds backends in **Java and
 **Languages & Backend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,python,javascript,html,css"/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,javascript,html,css,react,nodejs"/>
 </p>
 
 **Databases & Tools**
@@ -88,7 +88,7 @@ I'm a **B.Tech CSE (Cyber Security)** graduate who builds backends in **Java and
 
 | Project | What it does | Tech |
 |---|---|---|
-| 🎥 [**Smart Surveillance System**](https://github.com/AdityaWagh02/Smart-Surveillance-System-for-Missing-Persons-Criminal-Detection-with-Real-Time-Alerting) | Real-time missing person and criminal detection on live video, with automated alerts and database storage | `Python` `YOLO` `OpenCV` `MySQL` |
+| 🎥 [**Smart Surveillance System**](https://github.com/AdityaWagh02/Smart-Surveillance-System-for-Missing-Persons-Criminal-Detection-with-Real-Time-Alerting) | Team project for real-time missing person, criminal, weapon and suspicious-activity detection on live video, with email alerts | `Python` `YOLO` `OpenCV` `React` `Flask` `MySQL` |
 | 📰 [**AI Fake News Detection**](https://github.com/AdityaWagh02/AI-Fake-News-Detection-System) | TF-IDF with Logistic Regression, SVM and ensemble models, reaching 99% accuracy, served through Streamlit | `Python` `Scikit-Learn` `Streamlit` |
 | 📸 [**SmartAttend**](https://github.com/AdityaWagh02/SmartAttend-Face-QR-Attendance-Manager) | Attendance via face recognition plus QR verification, with automated reports and a dashboard | `Python` `OpenCV` `MySQL` |
 
@@ -96,7 +96,9 @@ I'm a **B.Tech CSE (Cyber Security)** graduate who builds backends in **Java and
 
 ## 🎓 Education
 
-**B.Tech, Computer Science (Cyber Security)**, G.H. Raisoni College of Engineering and Management, Pune · 2022 – 2026 · **CGPA 8.4 / 10**
+**PG Diploma in Mobile Computing**, C-DAC – Sunbeam Institute, Pune · Aug 2026 – Feb 2027 · Pursuing
+
+**B.Tech, Computer Science and Engineering (Cyber Security)**, G.H. Raisoni College of Engineering and Management, Pune · 2022 – 2026 · **CGPA 8.4 / 10**
 
 ---
 
@@ -104,11 +106,12 @@ I'm a **B.Tech CSE (Cyber Security)** graduate who builds backends in **Java and
 
 | | |
 |---|---|
+| 🏅 [Oracle Certified Foundations Associate – Agentic AI](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1BFE35233ED8E3A12AD763836B78D0E3D06A7BD4A867E12D94442842BEEF9AA3) | Oracle |
 | 🏅 [Deepening ABAP Programming Knowledge](https://badger.learning.sap.com/verify/xikel-nyhif-bypot-butyn-kevip) | SAP, verified |
 | 🏅 [Basic ABAP Programming](https://badger.learning.sap.com/verify/xulyg-selot-gavol-cebut-mitop) | SAP, verified |
 | 🏅 [Web Development Fundamentals](https://www.credly.com/badges/d7b18e4d-8c6d-442d-b813-9f247b2c654b) | IBM, Credly verified |
-| 🏆 110+ LeetCode problems solved | Data Structures & Algorithms |
-| 📄 Technical research publication | SCRS Publications |
+| 🏆 120+ LeetCode problems solved | [50 Days Badge 2025](https://leetcode.com/medal/?showImg=0&id=8353792&isLevel=false) |
+| 📄 [Research publication](https://publications.scrs.in/chapter/978-81-975670-6-3/9) | SCRS Publications |
 
 ---
 
