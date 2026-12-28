@@ -20,13 +20,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech CSE (Cyber Security)** graduate, now pursuing the **PG Diploma in Mobile Computing at C-DAC**. I build backends in **Java and Spring Boot** and test them like a QA engineer, with automated API and UI suites. My Cyber Security degree means I tend to think about how things break as well as how they work.
+I'm a **B.Tech CSE (Cyber Security)** graduate, now pursuing the **PG Diploma in Mobile Computing at C-DAC**. I build backends in **Java and Spring Boot**, with automated API and UI suites. My Cyber Security degree means I tend to think about how things break as well as how they work.
 
 <div align="center">
 
 | 🧩 Projects | 🧠 LeetCode | 🏅 Certifications | 🎓 CGPA |
 |:---:|:---:|:---:|:---:|
-| **8** built | **120+** solved | **4** verified | **8.4 / 10** |
+| **8** built | **175+** solved | **4** verified | **8.4 / 10** |
 
 </div>
 
