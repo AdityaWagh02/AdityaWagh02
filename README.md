@@ -42,8 +42,12 @@ I'm a **B.Tech CSE (Cyber Security)** graduate, now pursuing the **PG Diploma in
 **Languages & Backend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,python,javascript,html,css,react,nodejs"/>
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,python,javascript,html,css,react,nodejs,flutter"/>
 </p>
+
+**Mobile & AI**
+
+`Mobile App Development` `Hybrid Apps` `React Native` `Flutter` `Kotlin` `AI` `Generative AI` `AI in Mobile Apps`
 
 **Databases & Tools**
 
@@ -110,7 +114,7 @@ I'm a **B.Tech CSE (Cyber Security)** graduate, now pursuing the **PG Diploma in
 | 🏅 [Deepening ABAP Programming Knowledge](https://badger.learning.sap.com/verify/xikel-nyhif-bypot-butyn-kevip) | SAP, verified |
 | 🏅 [Basic ABAP Programming](https://badger.learning.sap.com/verify/xulyg-selot-gavol-cebut-mitop) | SAP, verified |
 | 🏅 [Web Development Fundamentals](https://www.credly.com/badges/d7b18e4d-8c6d-442d-b813-9f247b2c654b) | IBM, Credly verified |
-| 🏆 120+ LeetCode problems solved | [50 Days Badge 2025](https://leetcode.com/medal/?showImg=0&id=8353792&isLevel=false) |
+| 🏆 120+ LeetCode problems solved | [50 Days Badge 2026](https://leetcode.com/medal/?showImg=0&id=8353792&isLevel=false) |
 | 📄 [Research publication](https://publications.scrs.in/chapter/978-81-975670-6-3/9) | SCRS Publications |
 
 ---
