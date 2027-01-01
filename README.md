@@ -15,7 +15,7 @@ I'm a 2026 graduate who builds REST APIs with Java and Spring Boot, and writes A
 ## Featured Projects
 
 ### [Todo App: Spring Boot REST API + React](https://github.com/AdityaWagh02/fullstack-todo-app)
-`Java` `Spring Boot 3` `Spring Security` `JPA` `PostgreSQL` `React` · [Live demo](https://fullstack-todo-app-rust-theta.vercel.app)
+`Java` `Spring Boot 3` `Spring Security` `JPA` `PostgreSQL` `React` · 
 
 - Registration and login with JWT authentication and BCrypt password hashing
 - CRUD APIs with per-user data isolation, priorities, filtering and task statistics
@@ -58,7 +58,7 @@ I'm a 2026 graduate who builds REST APIs with Java and Spring Boot, and writes A
 
 ## Education
 
-- **PG Diploma in Mobile Computing**, C-DAC (Sunbeam Institute, Pune) · Aug 2026 – Feb 2027 (pursuing)
+- **PG Diploma in Mobile Computing**, C-DAC (Sunbeam Institute, Pune) · Aug 2026 – Feb 2027 
 - **B.Tech in Computer Science and Engineering (Cyber Security)**, G.H. Raisoni College of Engineering and Management, Pune · 2022 – 2026 · CGPA 8.4/10
 
 ## Certifications and Publication
